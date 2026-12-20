@@ -1,1 +1,1 @@
-__croaring_version__ = "v5.5.5"
+__croaring_version__ = "v5.7.1"
